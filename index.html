@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SIDNEY AUGUSTO - ADVOCACIA E CONSULTORIA JURIDICA</title>
+<meta name="description" content="SIDNEY AUGUSTO - ADVOCACIA E CONSULTORIA JURIDICA — Advogado — em Centro, Ourinhos — nota 5,0">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%23f2ece2%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2256%25%22%20text-anchor%3D%22middle%22%20font-family%3D%22serif%22%20font-size%3D%2234%22%20fill%3D%22%231c1a17%22%3ESA%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{ --bg:#f2ece2; --fg:#1c1a17; --muted:#5a534b; --line:#d8cdb6; --navy:#1a2b48; --brass:#8a6a3e; --display:'Spectral', Georgia, serif; --body:'Inter', system-ui, sans-serif; }
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);line-height:1.6}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px}
+header{padding:32px 0;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
+header .brand{font-family:var(--display);font-size:1.6rem;color:var(--navy);font-weight:600}
+nav a{color:var(--fg);text-decoration:none;margin-left:18px;font-weight:500;font-size:.9rem;letter-spacing:.05em;text-transform:uppercase}
+.hero{padding:96px 0 64px;display:grid;grid-template-columns:1fr .8fr;gap:48px;align-items:end}
+@media (max-width:860px){.hero{grid-template-columns:1fr;padding:48px 0}}
+.eyebrow{display:inline-block;color:var(--brass);font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:18px;font-weight:600;border-bottom:1px solid var(--brass);padding-bottom:6px}
+h1{font-family:var(--display);font-size:clamp(2.4rem,5vw,4rem);line-height:1.1;margin:0 0 22px;color:var(--navy);font-weight:600}
+.name-long{font-size:clamp(2rem,4vw,3rem)}
+.intro{font-size:1.1rem;color:var(--muted);max-width:48ch;margin:0 0 26px}
+.btn{display:inline-block;padding:14px 28px;background:var(--navy);color:#fff;border-radius:0;text-decoration:none;font-weight:500;border:none;cursor:pointer;font-size:.95rem;letter-spacing:.05em;text-transform:uppercase}
+.btn.outline{background:transparent;border:1px solid var(--navy);color:var(--navy)}
+.hero-photo,.hero-fallback{aspect-ratio:4/5;background:#d8cdb6;overflow:hidden}
+.hero-fallback{display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:5rem;color:var(--brass)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.proof{margin-top:18px;color:var(--brass);font-size:.95rem}
+.proof strong{color:var(--navy);font-weight:700}
+section{padding:80px 0;border-top:1px solid var(--line)}
+section h2{font-family:var(--display);font-size:2.4rem;margin:0 0 28px;color:var(--navy);font-weight:600}
+.services{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.services li{padding:28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.services li strong{display:block;font-family:var(--display);font-size:1.2rem;margin-bottom:6px;color:var(--navy);font-weight:600}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.steps li{padding:24px;background:#fff;border:1px solid var(--line)}
+.steps li .num{display:inline-block;font-family:var(--display);font-size:1.6rem;color:var(--brass);margin-bottom:6px;font-weight:600}
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.review{padding:28px;background:#fff;border:1px solid var(--line)}
+.review-head{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+.avatar{width:42px;height:42px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-family:var(--display)}
+.review-head strong{display:block}
+.review-head .when,.review-head .rating{display:block;color:var(--muted);font-size:.85rem}
+.review blockquote{margin:0;white-space:pre-line}
+.hours{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line)}
+.hours tr{border-bottom:1px solid var(--line)}
+.hours th,.hours td{text-align:left;padding:14px 16px;font-weight:400}
+.hours tr.is-today th{color:var(--navy);font-weight:700}
+.hours tr.is-closed{color:var(--muted)}
+.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{padding:6px 14px;border:1px solid var(--line);font-size:.85rem;letter-spacing:.05em;text-transform:uppercase;color:var(--brass)}
+.faq-item{padding:18px 0;border-bottom:1px solid var(--line)}
+.faq-item summary{cursor:pointer;font-family:var(--display);font-size:1.15rem;color:var(--navy);font-weight:600}
+.faq-item p{margin:12px 0 0;color:var(--muted)}
+.cta{padding:96px 0;text-align:center;background:var(--navy);color:#fff;border-top:none}
+.cta h2{font-family:var(--display);color:#fff;font-weight:600}
+.cta .btn{background:var(--brass);color:#fff}
+footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+</style>
+
+<style id="gm-extra-style">
+:root {
+  --g-bg: #f2ece2;
+  --g-ink: #1c1a17;
+  --g-muted: color-mix(in srgb, #1c1a17 50%, #f2ece2);
+  --g-line: color-mix(in srgb, #1c1a17 12%, #f2ece2);
+  --g-card: color-mix(in srgb, #f2ece2 70%, #1c1a17 4%);
+  --sans: 'Spectral', 'Inter', system-ui, sans-serif;
+  --serif: 'Spectral', Georgia, serif;
+}
+.gmx { font-family: var(--sans); width: min(1180px, calc(100% - 80px)); margin: 64px auto; }
+img { max-width: 100%; }
+.hero > * { min-width: 0; }
+@media (max-width: 860px) { .gmx { width: calc(100% - 48px); } }
+@media (max-width: 600px) { .gmx { width: calc(100% - 32px); } }
+.gmx h2 { font-family: var(--serif); font-size: 2rem; margin: 0 0 8px; color: var(--g-ink); }
+.gmx .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 12px; color: var(--g-muted); margin-bottom: 6px; }
+.gmx .lead { color: var(--g-muted); margin: 0 0 24px; max-width: 64ch; }
+.gmx-gallery .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+@media (max-width: 600px) { .gmx-gallery .grid { grid-template-columns: 1fr; } }
+.gmx-shot { margin: 0; background: var(--g-card); border: 1px solid var(--g-line); border-radius: 14px; overflow: hidden; }
+.gmx-shot:first-child { grid-column: span 2; }
+@media (max-width: 600px) { .gmx-shot:first-child { grid-column: auto; } }
+.gmx-shot img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+.gmx-shot:hover img { transform: scale(1.035); }
+.gmx-shot figcaption { padding: 8px 12px; font-size: 13px; color: var(--g-muted); }
+.gmx-data .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 760px) { .gmx-data .cards { grid-template-columns: 1fr; } }
+.gmx-card { padding: 16px; border: 1px solid var(--g-line); border-radius: 14px; background: var(--g-card); min-width: 0; overflow-wrap: anywhere; }
+.gmx-card-wide { grid-column: span 2; }
+@media (max-width: 760px) { .gmx-card-wide { grid-column: auto; } }
+.gmx-card h3 { font-family: var(--serif); margin: 0 0 10px; font-size: 1.1rem; }
+.gmx-card p, .gmx-card li { font-size: 14px; color: var(--g-ink); }
+.gmx-card ul { padding-left: 18px; margin: 6px 0; }
+.gmx-rating { display: flex; align-items: baseline; gap: 8px; font-family: var(--serif); }
+.gmx-rating .num { font-size: 2.4rem; font-weight: 700; }
+.gmx-rating .stars { color: var(--g-muted); }
+.gmx-bars { display: grid; grid-template-columns: 60px 1fr 40px; align-items: center; gap: 8px; margin-top: 6px; font-size: 13px; }
+.gmx-bars .bar { height: 8px; background: var(--g-line); border-radius: 4px; overflow: hidden; }
+.gmx-bars .bar > i { display: block; height: 100%; background: var(--g-ink); }
+.gmx-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; list-style: none; }
+.gmx-chips li { padding: 4px 10px; border: 1px solid var(--g-line); border-radius: 999px; font-size: 12px; }
+.gmx-attrib { margin-top: 18px; font-size: 12px; color: var(--g-muted); }
+.gmx-more { margin-top: 18px; border: 1px solid var(--g-line); border-radius: 14px; padding: 14px 18px; background: var(--g-card); }
+.gmx-more summary { cursor: pointer; color: var(--g-ink); font-size: 14px; }
+.gmx-more .grid { margin-top: 14px; }
+details.gmx-technical { font-size: 12px; color: var(--g-muted); }
+details.gmx-technical summary { cursor: pointer; padding: 8px 0; }
+.gmx-btns a { display: inline-block; margin-right: 8px; margin-top: 6px; padding: 6px 10px; border: 1px solid var(--g-line); border-radius: 999px; text-decoration: none; color: var(--g-ink); font-size: 12px; }
+@media (max-width: 640px) {
+  header { flex-wrap: wrap; align-items: flex-start; gap: 8px 16px; }
+  header nav { width: 100%; display: flex; flex-wrap: wrap; gap: 6px 16px; }
+  header nav a { margin-left: 0; }
+}
+</style></head>
+<body>
+<div class="wrap">
+<header><div class="brand">SIDNEY AUGUSTO - ADVOCACIA E CONSULTORIA JURIDICA</div><nav><a href="#sobre">Sobre</a><a href="#atuacao">Areas de atuacao</a><a href="#avaliacoes">Avaliacoes</a><a href="#faq">FAQ</a></nav></header>
+
+<section class="hero">
+  <div>
+    <span class="eyebrow">Advocacia · Centro, Ourinhos</span>
+    <h1 class="long">SIDNEY AUGUSTO - ADVOCACIA E CONSULTORIA JURIDICA: atuacao juridica com clareza</h1>
+    <p class="intro">Em Centro, Ourinhos, advocacia que explica antes de agir.</p>
+    <a href="#contato" class="btn">Falar com a equipe</a>
+    <p class="proof"><strong>5,0</strong> com 37 avaliacoes no Google</p>
+  </div>
+  <div><img class="hero-photo" src="assets/foto-1.jpg" alt="SIDNEY AUGUSTO - ADVOCACIA E CONSULTORIA JURIDICA" loading="eager" decoding="async"></div>
+</section>
+
+<section id="sobre"><h2>Sobre</h2><p class="intro">Em Centro, Ourinhos, advocacia que explica antes de agir.</p></section>
+
+<section id="atuacao"><h2>Areas de atuacao</h2><ul class="services"><li><strong>Direito civil</strong><span>Contratos, familia, sucessoes.</span></li><li><strong>Trabalhista</strong><span>Defesa e orientacao preventiva.</span></li><li><strong>Consumidor</strong><span>Indenizacoes, cobrancas indevidas.</span></li><li><strong>Empresarial</strong><span>Contratos societarios e contratos comerciais.</span></li></ul></section>
+
+<section id="passos"><h2>Como funciona</h2><ol class="steps"><li><span class="num">1</span><div class="step-body"><strong>Triagem</strong><div>Escuta inicial.</div></div></li><li><span class="num">2</span><div class="step-body"><strong>Estrategia</strong><div>Plano juridico por escrito.</div></div></li><li><span class="num">3</span><div class="step-body"><strong>Execucao</strong><div>Acompanhamento de ponta a ponta.</div></div></li></ol></section>
+
+<section id="avaliacoes"><h2>O que dizem os clientes</h2><div class="reviews"><figure class="review">
+      <div class="review-head"><span class="avatar">KA</span><div><strong>Kleber Anderson</strong><span class="when">um ano atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Gostaria de expressar minha satisfação com os trabalhos realizados. Desde o primeiro contato, percebi profissionalismo, transparência e dedicação em cada etapa do processo. As orientações foram sempre claras, objetivas e transmitiram segurança para a tomada de decisões, o que fez toda diferença nos momentos mais delicados.<br><br>A disponibilidade para esclarecer dúvidas, a agilidade no andamento dos casos e o cuidado com os detalhes demonstram não só competência técnica, mas também respeito e compromisso com o cliente.<br><br>Estou muito satisfeito com os resultados alcançados e, principalmente, com a forma ética e humana com que fui atendido. Sem dúvida, recomendaria os serviços a quem busca confiança, seriedade e excelência na advocacia.”</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">NR</span><div><strong>Nataly Ribeiro</strong><span class="when">um ano atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Quero registrar aqui minha admiração e gratidão por esse profissional incrível. Um advogado extremamente competente, dedicado, comprometido e que exerce sua profissão com excelência. Sempre atuando com seriedade, ética e muito profissionalismo. Parabéns pelo trabalho impecável e pela responsabilidade com que conduz cada caso.</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">AA</span><div><strong>Abner Aquino</strong><span class="when">um ano atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Escritório extremamente proficional, estao todos de PARABÉNS pelo atendimento humanizado sempre empenhados em lutar pelo direitos dos clientes, so tenho a agradecer muito pelos serviços prestados pelo Dr Sidney e seu escritório SUPER RECOMENDO.🙏👏👏👏👏👏👏 …</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">VP</span><div><strong>Valdemir Pereira nascimento</strong><span class="when">um ano atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Gostei de mais pode ser visto de uma maneira geral onde a maioria tem acesso parabéns pelo ótimo trabalho.</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">MF</span><div><strong>Maikon Fermiano</strong><span class="when">um ano atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Um excelente profissional boa pessoa prestativo , educado tá de parabéns só tenho q agradecer 🙏</blockquote>
+    </figure></div></section>
+
+<section id="horarios"><h2>Horarios</h2><table class="hours">
+    <tbody><tr class=" "><th>Segunda</th><td>08:00–12:00 · 13:30–18:00</td></tr><tr class=" "><th>Terca</th><td>08:00–12:00 · 13:30–18:00</td></tr><tr class=" "><th>Quarta</th><td>08:00–12:00 · 13:30–18:00</td></tr><tr class=" "><th>Quinta</th><td>08:00–12:00 · 13:30–18:00</td></tr><tr class=" "><th>Sexta</th><td>08:00–12:00 · 13:30–18:00</td></tr><tr class="is-today is-closed"><th>Sabado <em>hoje</em></th><td>Fechado</td></tr><tr class=" is-closed"><th>Domingo</th><td>Fechado</td></tr></tbody>
+  </table></section>
+
+<section id="comodidades"><h2>Comodidades</h2><ul class="chips"><li>Entrada com acessibilidade para pessoas em cadeira de rodas</li><li>Estacionamento com acessibilidade para pessoas em cadeira de rodas</li></ul></section>
+
+<section id="faq"><h2>Perguntas frequentes</h2><details class="faq-item"><summary>Cobra consulta?</summary><p>Consulte a politica de honorarios.</p></details><details class="faq-item"><summary>Atende online?</summary><p>Sim, por videochamada.</p></details></section>
+
+<main></main>
+
+    <section class="gmx gmx-gallery" id="fotos">
+      <div class="kicker">Google Maps · 4 fotos</div>
+      <h2>Fotos publicas do SIDNEY AUGUSTO - ADVOCACIA E CONSULTORIA JURIDICA no Google Maps</h2>
+      <p class="lead">Capa, fotos do perfil e fotos anexadas as avaliacoes, como estao no Google.</p>
+      <details class="gmx-more"><summary>Ver as 4 fotos publicas</summary><div class="grid">
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AL4_8Wj10oJEd17lK1jwG53QqpN1o_-9ViCmRsmlBK0_73mlVL9CJmAZpto1Fn6iw1jbrq6HNMg6aD5lByn3Cs445_wGKc3cVon1q3LX3di18bMi_TSI6csiHqQbAgb9XshuNoTmofqFawJk4As=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-1.jpg" alt="SIDNEY AUGUSTO - ADVOCACIA E CONSULTORIA JURIDICA — Foto publica (destaque)" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto principal do Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/a-/ALV-UjX-4ddM_XvpO_NaG0OM-0_guHaB7c4yXI7KiakWeHwemKWB-mJNpA=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-2.jpg" alt="SIDNEY AUGUSTO - ADVOCACIA E CONSULTORIA JURIDICA — Foto de Nataly Ribeiro no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Nataly Ribeiro no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/a-/ALV-UjW8_BeSuXEoBCvVC3MZ7R0JLQXoAS1bIJnIi08jhYbt3Fg68cURVQ=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-3.jpg" alt="SIDNEY AUGUSTO - ADVOCACIA E CONSULTORIA JURIDICA — Foto de Kleber Anderson no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Kleber Anderson no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/a/ACg8ocIjRTa7oA5r_m2F-AA9FGXW9uxmVRB2fya8k6WgsWcqfonxLQ=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-4.png" alt="SIDNEY AUGUSTO - ADVOCACIA E CONSULTORIA JURIDICA — Foto de Abner Aquino no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Abner Aquino no Google Maps</figcaption>
+          </figure></div></details>
+      <p class="gmx-attrib">Atribuicao: fotos publicas do Google Maps. Clique para abrir em tamanho maior.</p>
+    </section>
+    <section class="gmx gmx-data" id="ficha-google">
+      <div class="kicker">Ficha publica do Google Maps</div>
+      <h2>Informacoes verificadas no Google</h2>
+      <p class="lead">O que o Google mostra quando alguem pesquisa por este negocio. A ficha e parte do site.</p>
+      <div class="cards">
+      <div class="gmx-card gmx-card-wide">
+        <h3>Localizacao</h3>
+        <p>R. Maranhão, 103, Centro, Ourinhos - São Paulo, 19911-790</p>
+        <p><strong>Plus Code:</strong> 24FM+WG Centro, Ourinhos - SP</p>
+        <p><strong>Coordenadas:</strong> -22.9751589, -49.8661459</p>
+        <div class="gmx-btns">
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=-22.9751589,-49.8661459" target="_blank" rel="noopener">Tracar rota</a>
+          <a href="https://www.google.com/maps/place/SIDNEY+AUGUSTO+-+ADVOCACIA+E+CONSULTORIA+JURIDICA/@-22.97779,-49.8682,13z/data=!4m6!3m5!1s0x38f4956dc7830f5:0xe1eae48b28352c0c!8m2!3d-22.9751589!4d-49.8661459!16s%2Fg%2F11xdq79jb_?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Abrir no Google Maps</a>
+          
+        </div>
+      </div>
+      <div class="gmx-card">
+        <h3>Contato</h3>
+        <p><strong>Telefone:</strong> <a href="tel:14996706487">(14) 99670-6487</a></p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/5514996706487" target="_blank" rel="noopener">(14) 99670-6487</a></p>
+        
+        
+      </div>
+      <div class="gmx-card">
+        <h3>Categorias no Google</h3>
+        <ul><li>Advogado</li><li>Advogado(a) civil</li><li>Advogado criminal</li><li>Advogado trabalhista</li><li>Advogado previdenciário</li></ul>
+      </div>
+      <div class="gmx-card gmx-card-wide">
+        <h3>Horarios da semana</h3>
+        <table style="width:100%;border-collapse:collapse">
+          <tbody><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Segunda</th><td style="padding:6px 8px;color:var(--g-ink)">08:00–12:00 · 13:30–18:00</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Terca</th><td style="padding:6px 8px;color:var(--g-ink)">08:00–12:00 · 13:30–18:00</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Quarta</th><td style="padding:6px 8px;color:var(--g-ink)">08:00–12:00 · 13:30–18:00</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Quinta</th><td style="padding:6px 8px;color:var(--g-ink)">08:00–12:00 · 13:30–18:00</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Sexta</th><td style="padding:6px 8px;color:var(--g-ink)">08:00–12:00 · 13:30–18:00</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Sabado (hoje)</th><td style="padding:6px 8px;color:var(--g-muted)">Fechado</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Domingo</th><td style="padding:6px 8px;color:var(--g-muted)">Fechado</td></tr></tbody>
+        </table>
+      </div>
+      <div class="gmx-card">
+        <h3>Reputacao no Google</h3>
+        <div class="gmx-rating"><span class="num">5,0</span><span class="stars">★★★★★</span></div>
+        <p>37 avaliacoes</p>
+        
+          <div class="gmx-bars"><span>5★</span><span class="bar"><i style="width:100%"></i></span><span style="text-align:right;color:var(--g-muted)">100%</span></div>
+        
+          <div class="gmx-bars"><span>4★</span><span class="bar"><i style="width:0%"></i></span><span style="text-align:right;color:var(--g-muted)">0%</span></div>
+        
+          <div class="gmx-bars"><span>3★</span><span class="bar"><i style="width:0%"></i></span><span style="text-align:right;color:var(--g-muted)">0%</span></div>
+        
+          <div class="gmx-bars"><span>2★</span><span class="bar"><i style="width:0%"></i></span><span style="text-align:right;color:var(--g-muted)">0%</span></div>
+        
+          <div class="gmx-bars"><span>1★</span><span class="bar"><i style="width:0%"></i></span><span style="text-align:right;color:var(--g-muted)">0%</span></div>
+        
+        <p><a href="https://www.google.com/maps/place/SIDNEY+AUGUSTO+-+ADVOCACIA+E+CONSULTORIA+JURIDICA/@-22.97779,-49.8682,13z/data=!4m6!3m5!1s0x38f4956dc7830f5:0xe1eae48b28352c0c!8m2!3d-22.9751589!4d-49.8661459!16s%2Fg%2F11xdq79jb_?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Ler todas as avaliacoes</a></p>
+      </div>
+      <div class="gmx-card">
+        <h3>Comodidades e servicos</h3>
+        <ul class="gmx-chips"><li>Entrada com acessibilidade para pessoas em cadeira de rodas</li><li>Estacionamento com acessibilidade para pessoas em cadeira de rodas</li></ul>
+      </div>
+    <div class="gmx-card gmx-card-wide">
+      <details class="gmx-technical">
+        <summary>Dados tecnicos do perfil</summary>
+        <p><strong>Place ID:</strong> ChIJ9TB43FZJjwMRDCw1KIvk6uE<br><strong>CID:</strong> 16279075089410239500<br><strong>Data ID:</strong> 0x38f4956dc7830f5:0xe1eae48b28352c0c<br><strong>Fuso:</strong> America/Sao_Paulo<br><strong>Proprietario:</strong> SIDNEY AUGUSTO - ADVOCACIA E CONSULTORIA JURIDICA (proprietário)</p>
+      </details>
+    </div></div>
+      <p class="gmx-attrib">Fonte: perfil publico no Google Maps, consultado em 19/12/2026.</p>
+    </section><section class="cta" id="contato"><h2>Falar com a equipe</h2><a href="https://wa.me/5514996706487" class="btn">Falar com a equipe</a></section>
+<footer><div>© 2026 SIDNEY AUGUSTO - ADVOCACIA E CONSULTORIA JURIDICA — Centro, Ourinhos</div><div><a href="https://www.google.com/maps/place/SIDNEY+AUGUSTO+-+ADVOCACIA+E+CONSULTORIA+JURIDICA/@-22.97779,-49.8682,13z/data=!4m6!3m5!1s0x38f4956dc7830f5:0xe1eae48b28352c0c!8m2!3d-22.9751589!4d-49.8661459!16s%2Fg%2F11xdq79jb_?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" style="color:inherit">Ver no Google Maps</a></div></footer>
+</div>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"SIDNEY AUGUSTO - ADVOCACIA E CONSULTORIA JURIDICA","telephone":"(14) 99670-6487","address":{"@type":"PostalAddress","streetAddress":"R. Maranhão, 103","addressLocality":"Ourinhos","addressRegion":"São Paulo","postalCode":"19911-790","addressCountry":"BR"},"aggregateRating":{"@type":"AggregateRating","ratingValue":5,"reviewCount":37},"image":["assets/foto-1.jpg","assets/foto-2.jpg","assets/foto-3.jpg","assets/foto-4.png"],"geo":{"@type":"GeoCoordinates","latitude":-22.9751589,"longitude":-49.8661459},"sameAs":["https://www.google.com/maps/place/SIDNEY+AUGUSTO+-+ADVOCACIA+E+CONSULTORIA+JURIDICA/@-22.97779,-49.8682,13z/data=!4m6!3m5!1s0x38f4956dc7830f5:0xe1eae48b28352c0c!8m2!3d-22.9751589!4d-49.8661459!16s%2Fg%2F11xdq79jb_?hl=pt&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"],"hasMap":"https://www.google.com/maps/place/SIDNEY+AUGUSTO+-+ADVOCACIA+E+CONSULTORIA+JURIDICA/@-22.97779,-49.8682,13z/data=!4m6!3m5!1s0x38f4956dc7830f5:0xe1eae48b28352c0c!8m2!3d-22.9751589!4d-49.8661459!16s%2Fg%2F11xdq79jb_?hl=pt&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D","identifier":"ChIJ9TB43FZJjwMRDCw1KIvk6uE / 16279075089410239500 / 0x38f4956dc7830f5:0xe1eae48b28352c0c","knowsAbout":["Advogado","Advogado(a) civil","Advogado criminal","Advogado trabalhista","Advogado previdenciário"],"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Acessibilidade: Entrada com acessibilidade para pessoas em cadeira de rodas","value":true},{"@type":"LocationFeatureSpecification","name":"Acessibilidade: Estacionamento com acessibilidade para pessoas em cadeira de rodas","value":true}],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"08:00","closes":"12:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"13:30","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Tuesday","opens":"08:00","closes":"12:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Tuesday","opens":"13:30","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Wednesday","opens":"08:00","closes":"12:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Wednesday","opens":"13:30","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"08:00","closes":"12:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"13:30","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"08:00","closes":"12:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"13:30","closes":"18:00"}],"review":[{"@type":"Review","author":{"@type":"Person","name":"Kleber Anderson"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Gostaria de expressar minha satisfação com os trabalhos realizados. Desde o primeiro contato, percebi profissionalismo, transparência e dedicação em cada etapa do processo. As orientações foram sempre claras, objetivas e transmitiram segurança para a tomada de decisões, o que fez toda diferença nos momentos mais delicados.\n\nA disponibilidade para esclarecer dúvidas, a agilidade no andamento dos casos e o cuidado com os detalhes demonstram não só competência técnica, mas também respeito e compromisso com o cliente.\n\nEstou muito satisfeito com os resultados alcançados e, principalmente, com a forma ética e humana com que fui atendido. Sem dúvida, recomendaria os serviços a quem busca confiança, seriedade e excelência na advocacia.”","datePublished":"2025-06-21T21:12:24.7861Z"},{"@type":"Review","author":{"@type":"Person","name":"Nataly Ribeiro"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Quero registrar aqui minha admiração e gratidão por esse profissional incrível. Um advogado extremamente competente, dedicado, comprometido e que exerce sua profissão com excelência. Sempre atuando com seriedade, ética e muito profissionalismo. Parabéns pelo trabalho impecável e pela responsabilidade com que conduz cada caso.","datePublished":"2025-06-21T21:09:12.352039Z"},{"@type":"Review","author":{"@type":"Person","name":"Abner Aquino"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Escritório extremamente proficional, estao todos de PARABÉNS pelo atendimento humanizado sempre empenhados em lutar pelo direitos dos clientes, so tenho a agradecer muito pelos serviços prestados pelo Dr Sidney e seu escritório SUPER RECOMENDO.🙏👏👏👏👏👏👏 …","datePublished":"2025-06-21T21:21:13.89582Z"},{"@type":"Review","author":{"@type":"Person","name":"Valdemir Pereira nascimento"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Gostei de mais pode ser visto de uma maneira geral onde a maioria tem acesso parabéns pelo ótimo trabalho.","datePublished":"2025-08-11T22:00:38.792219Z"},{"@type":"Review","author":{"@type":"Person","name":"Maikon Fermiano"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Um excelente profissional boa pessoa prestativo , educado tá de parabéns só tenho q agradecer 🙏","datePublished":"2025-07-01T21:21:43.751026Z"}]}</script>
+</body>
+</html>
